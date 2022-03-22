@@ -34,7 +34,7 @@ POST BASE_URL/add-data
 
 Add new data to the database. Data must be in json format and follow the specifications detailed above. 
 
-GET BASE_URL/patients/<patientid>/<datatype>
+GET `BASE_URL/patients/<patientid>/<datatype>`
 
 Get patient's data for a specific datatype. 
 
