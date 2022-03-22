@@ -1,5 +1,15 @@
+## CHAT MODULE
+API for chat function of hospital application.
 
-### MESSAGE MODULE
+### Functions
+##### **POST** ROOT_URL/chat/add
+
+Insert new chat document into the MongoDB's chat collection.
+
+#####
+
+#####
+
 * Message (no live video, more like imessage)
     * Sender
     * Recipient 
