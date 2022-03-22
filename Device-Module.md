@@ -30,7 +30,7 @@ Possible values for `DATA_TYPE`:
 * glucometer
 
 #### Functions
-POST BASE_URL/add-data
+POST `BASE_URL/add-data`
 
 Add new data to the database. Data must be in json format and follow the specifications detailed above. 
 
