@@ -47,7 +47,7 @@ Get patient's data for a specific datatype.
 **Test Cases**
 1. Add data from devices
     1. Valid data
-        '''
+        ```css
         {
         'key': 'abc',
         'patientid': 'JohnDoe',
@@ -55,18 +55,18 @@ Get patient's data for a specific datatype.
         'values': [170, 175, 172],
         'timestamps': ['2020-03-27T19:46:21', '2020-03-28T19:46:21', '2020-03-28T19:56:21']
         }
-        '''
+        ```
     2. Missing field
-        '''
+        ```css
         {
         'key': 'def',
         'patientid': 'JaneDoe',
         'values': [180, 175, 179],
         'timestamps': ['2020-03-27T19:46:21', '2020-03-28T19:46:21', '2020-03-28T19:56:21']
         }
-        '''    
+        ```    
     3. Invalid device key
-        '''
+        ```css
         {
         'key': 'ghi',
         'patientid': 'JaneDoe',
@@ -74,7 +74,7 @@ Get patient's data for a specific datatype.
         'values': [170, 175, 172],
         'timestamps': ['2020-03-27T19:46:21', '2020-03-28T19:46:21', '2020-03-28T19:56:21']
         }
-        '''
+        ```
 2. Get user data
     1. Valid request `http://127.0.0.1:5000/device/patients/JohnDoe/weight`
     2. Invalid user `http://127.0.0.1:5000/device/patients/JanetDoe/pulse`
