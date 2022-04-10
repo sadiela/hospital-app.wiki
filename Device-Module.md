@@ -47,13 +47,42 @@ Get patient's data for a specific datatype.
 **Test Cases**
 1. Add data from devices
     1. Valid data
+        '''
+        {
+        'key': 'abc',
+        'patientid': 'JohnDoe',
+        'data_type': 'weight',
+        'values': [170, 175, 172],
+        'timestamps': ['2020-03-27T19:46:21', '2020-03-28T19:46:21', '2020-03-28T19:56:21']
+        }
+        '''
     2. Missing field
+        '''
+        {
+        'key': 'def',
+        'patientid': 'JaneDoe',
+        'values': [180, 175, 179],
+        'timestamps': ['2020-03-27T19:46:21', '2020-03-28T19:46:21', '2020-03-28T19:56:21']
+        }
+        '''    
     3. Invalid device key
+        '''
+        {
+        'key': 'ghi',
+        'patientid': 'JaneDoe',
+        'data_type': 'weight',
+        'values': [170, 175, 172],
+        'timestamps': ['2020-03-27T19:46:21', '2020-03-28T19:46:21', '2020-03-28T19:56:21']
+        }
+        '''
 2. Get user data
-    1. Valid request
-    2. Invalid user
-    3. Invalid data type
+    1. Valid request `http://127.0.0.1:5000/device/patients/JohnDoe/weight`
+    2. Invalid user `http://127.0.0.1:5000/device/patients/JanetDoe/pulse`
+    3. Invalid data type `http://127.0.0.1:5000/device/patients/JaneDoe/blood_press`
 
 See [device_module/device_api_tests.py](https://github.com/sadiela/hospital-app/blob/main/device_module/device_api_tests.py) for full test code. See results of tests below:
+
+<img width="516" alt="Screen Shot 2022-04-10 at 7 58 31 PM" src="https://user-images.githubusercontent.com/18174572/162645507-79e4eb57-d578-4dca-b7b5-11b1c41d5fd2.png">
+
 
 
