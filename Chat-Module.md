@@ -110,6 +110,7 @@ chat_object = {
     1. For message that exists `'http://127.0.0.1:5000/chat/delete/0'`
     2. For message not present in the collection `'http://127.0.0.1:5000/chat/delete/15'`
 
-See [chat_module/chat_api_tests.py]() for full test code. See results of tests below:
+See [chat_module/chat_api_tests.py](https://github.com/sadiela/hospital-app/blob/main/chat_module/chat_api_tests.py) for full test code. See results of tests below:
 
-![chat_tests](https://user-images.githubusercontent.com/18174572/162636431-68189b6f-5a6c-4a9b-bd55-440d341bdbde.PNG)
+<img width="210" alt="Screen Shot 2022-04-10 at 7 35 09 PM" src="https://user-images.githubusercontent.com/18174572/162644790-7c7c741c-5d39-480f-9eda-13a061242b17.png">
+
