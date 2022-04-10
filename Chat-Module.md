@@ -75,7 +75,7 @@ chat_object = {
 }
 ```
 2. Insert invalid chat data
-    a. Missing a required field
+    1. Missing a required field
         ```
         invalid_chat_object = {
             'chatid': 3,
@@ -85,7 +85,7 @@ chat_object = {
             'text_message':'Hello!'
         }
         ```
-    b. Has all required fields, but a value is the wrong type
+    2. Has all required fields, but a value is the wrong type
         ```
         invalid_chat_object = {
             'chatid': 4,
@@ -97,13 +97,13 @@ chat_object = {
         }
         ```
 3. Get message by `chatid`
-    a. For a chat that exists
-    b. For chat not present in the DB
+    1. For a chat that exists
+    2. For chat not present in the DB
 4. Get message(s) by `sessionid`
-    a. For a session that exists
-    b. For a session not present in the DB
+    1. For a session that exists
+    2. For a session not present in the DB
 5. Get message(s) by `userid`
-    a. For user that exists
-    b. For user not present in the DB
+    1. For user that exists
+    2. For user not present in the DB
 6. Get all messages
 7. Delete a chat by `chatid`
