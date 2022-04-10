@@ -54,6 +54,6 @@ Get patient's data for a specific datatype.
     2. Invalid user
     3. Invalid data type
 
-See device_module/device_api_tests.py for full test code. See results of tests below:
+See [device_module/device_api_tests.py](https://github.com/sadiela/hospital-app/blob/main/device_module/device_api_tests.py) for full test code. See results of tests below:
 
 
