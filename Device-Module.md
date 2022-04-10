@@ -45,3 +45,13 @@ Get patient's data for a specific datatype.
 
 Eventually, this data will be stored in a database. For now, we add it to our "patients" JSON object under the proper patient (this is the "shell" implementation). 
 
+### Test Results
+**Test Cases**
+1. Add data from devices
+    1. Valid data
+    2. Missing field
+    3. Invalid device key
+2. Get user data
+    1. Valid request
+    2. Invalid user
+    3. Invalid data type
