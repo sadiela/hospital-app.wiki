@@ -34,23 +34,23 @@ voice_message: Raw (OPTIONAL)
 video_message: Raw (OPTIONAL)
 ```
 
-##### **GET** ROOT_URL/devices
+##### **GET** ROOT_URL/admin/devices
 
 Return list of all valid device IDs.
 
-##### **GET** ROOT_URL/doctors/<patientid>
+##### **GET** ROOT_URL/admin/doctors/<patientid>
 
 Return IDs of all doctors assigned to the given patient.  
 
-##### **GET** ROOT_URL/patients/<doctorid>
+##### **GET** ROOT_URL/admin/patients/<doctorid>
 
 Return IDs of all patients assigned to the given doctor.  
 
-##### **GET** ROOT_URL/people/<roleid>
+##### **GET** ROOT_URL/admin/people/<roleid>
 
 Return data for all users of the provided role.
 
-##### **POST** ROOT_URL/add_user
+##### **POST** ROOT_URL/admin/add_user
 
 Add user to user database. Can only add one user at a time. Data must be in JSON format and have the following fields/datatypes to be accepted: 
 
@@ -63,7 +63,7 @@ doctors: List(Int)
 patients: List(Int)
 ```
 
-##### **POST** ROOT_URL/remove_user/<userid>
+##### **POST** ROOT_URL/admin/remove_user/<userid>
 
 Remove specified user from the user database (ADMINS ONLY)
 
