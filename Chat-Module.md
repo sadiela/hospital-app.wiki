@@ -108,4 +108,4 @@ chat_object = {
 6. Get all messages `'http://127.0.0.1:5000/chat/messages'`
 7. Delete a chat by `chatid` 
     1. For message that exists `'http://127.0.0.1:5000/chat/delete/0'`
-    2. For message not present in the collection `'http://127.0.0.1:5000/chat/delete/15'
+    2. For message not present in the collection `'http://127.0.0.1:5000/chat/delete/15'`
