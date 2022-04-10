@@ -97,13 +97,15 @@ chat_object = {
         }
         ```
 3. Get message by `chatid`
-    1. For a chat that exists
-    2. For chat not present in the DB
-4. Get message(s) by `sessionid`
-    1. For a session that exists
-    2. For a session not present in the DB
+    1. For a chat that exists `'http://127.0.0.1:5000/chat/message/0'`
+    2. For chat not present in the collection `'http://127.0.0.1:5000/chat/message/8'`
+4. Get message(s) by `sessionid` 
+    1. For a session that exists `'http://127.0.0.1:5000/chat/session/1'`
+    2. For a session not present in the collection `'http://127.0.0.1:5000/chat/session/5'`
 5. Get message(s) by `userid`
-    1. For user that exists
-    2. For user not present in the DB
-6. Get all messages
-7. Delete a chat by `chatid`
+    1. For user that exists `'http://127.0.0.1:5000/chat/user/JohnDoe'`
+    2. For user not present in the collection `'http://127.0.0.1:5000/chat/user/JackDoe'`
+6. Get all messages `'http://127.0.0.1:5000/chat/messages'`
+7. Delete a chat by `chatid` 
+    1. For message that exists `'http://127.0.0.1:5000/chat/delete/0'`
+    2. For message not present in the collection `'http://127.0.0.1:5000/chat/delete/15'
