@@ -52,7 +52,7 @@ Return data for all users of the provided role.
 
 ##### **POST** ROOT_URL/admin/add_user
 
-Add user to user database. Can only add one user at a time. Data must be in JSON format and have the following fields/datatypes to be accepted: 
+Add user to user database (ADMINS ONLY). Can only add one user at a time. Data must be in JSON format and have the following fields/datatypes to be accepted: 
 
 ```
 userid: Int
@@ -67,4 +67,50 @@ patients: List(Int)
 
 Remove specified user from the user database (ADMINS ONLY)
 
-### UNIT TEST RESULTS
+### TEST RESULTS
+** Test Cases **
+1. Add user
+    1. Add doctor
+        ```
+        doctor1 = {
+            'userid':2,
+            'username':'BobSmith',
+            'role':1,
+            'patients':['JohnDoe', 'JaneDoe']
+        }
+        ```
+    2. Add patient
+        ```
+        patient1 = {
+            'userid':0,
+            'username':'JohnDoe',
+            'role':0,
+            'devices':['abc'],
+            'doctors':['BobSmith'],
+        }
+        ```
+    3. Add administrator 
+        ```
+        admin1 = {
+            'userid':3,
+            'username':'NancyBrown',
+            'role':2
+        }
+        ```
+    4. Try to add invalid user
+        ```
+        invalid_user = {
+            'userid':0,
+            'username':4,
+            'role':0
+        }
+        ```
+2. List devices `'http://127.0.0.1:5000/admin/devices'`
+3. List all patients `'http://127.0.0.1:5000/admin/people/0'`
+4. List all doctors `'http://127.0.0.1:5000/admin/people/1'`
+5. List all administrators `'http://127.0.0.1:5000/admin/people/2'`
+6. List all doctors for a given patient `'http://127.0.0.1:5000/admin/doctors/0'`
+7. List all patients for a given doctor `'http://127.0.0.1:5000/admin/patients/2'`
+8. Delete user `'http://127.0.0.1:5000/admin/remove_user/0'`
+
+See [admin_module/admin_api_tests.py]() for test code. Results below: 
