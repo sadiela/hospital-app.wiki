@@ -43,8 +43,6 @@ Get patient's data for a specific datatype.
 * patient data has no key field
 * key is not in valid device keys list
 
-Eventually, this data will be stored in a database. For now, we add it to our "patients" JSON object under the proper patient (this is the "shell" implementation). 
-
 ### Test Results
 **Test Cases**
 1. Add data from devices
@@ -55,3 +53,7 @@ Eventually, this data will be stored in a database. For now, we add it to our "p
     1. Valid request
     2. Invalid user
     3. Invalid data type
+
+See device_module/device_api_tests.py for full test code. See results of tests below:
+
+
