@@ -59,3 +59,51 @@ Return all messages from chat database.
 ##### **GET** ROOT_URL/chat/delete/<chatid>
 
 Delete the message with the given chatid from the chat database
+
+### Test Results
+
+**Test Cases**
+1. Insert valid chat data
+```
+chat_object = {
+    'chatid': 0,
+    'sessionid': 1,
+    'sender':'JohnDoe', # use id from people database
+    'recipients':['DrSmith'], # probably use ids for this
+    'timestamp':'2020-03-27T19:46:21',
+    'text_message':'Hello!'
+}
+```
+2. Insert invalid chat data
+    a. Missing a required field
+        ```
+        invalid_chat_object = {
+            'chatid': 3,
+            'sessionid': 1,
+            'recipients':['DrSmith'], # probably use ids for this
+            'timestamp':'2020-03-27T19:46:21',
+            'text_message':'Hello!'
+        }
+        ```
+    b. Has all required fields, but a value is the wrong type
+        ```
+        invalid_chat_object = {
+            'chatid': 4,
+            'sessionid': 1,
+            'sender': 5,
+            'recipients':['DrSmith'], # probably use ids for this
+            'timestamp':'2020-03-27T19:46:21',
+            'text_message':'Hello!'
+        }
+        ```
+3. Get message by `chatid`
+    a. For a chat that exists
+    b. For chat not present in the DB
+4. Get message(s) by `sessionid`
+    a. For a session that exists
+    b. For a session not present in the DB
+5. Get message(s) by `userid`
+    a. For user that exists
+    b. For user not present in the DB
+6. Get all messages
+7. Delete a chat by `chatid`
