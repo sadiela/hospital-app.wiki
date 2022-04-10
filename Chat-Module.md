@@ -109,3 +109,7 @@ chat_object = {
 7. Delete a chat by `chatid` 
     1. For message that exists `'http://127.0.0.1:5000/chat/delete/0'`
     2. For message not present in the collection `'http://127.0.0.1:5000/chat/delete/15'`
+
+See [chat_module/chat_api_tests.py]() for full test code. See results of tests below:
+
+![chat_tests](https://user-images.githubusercontent.com/18174572/162636431-68189b6f-5a6c-4a9b-bd55-440d341bdbde.PNG)
