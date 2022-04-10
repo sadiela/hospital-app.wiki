@@ -113,6 +113,6 @@ Remove specified user from the user database (ADMINS ONLY)
 7. List all patients for a given doctor `'http://127.0.0.1:5000/admin/patients/2'`
 8. Delete user `'http://127.0.0.1:5000/admin/remove_user/0'`
 
-See [admin_module/admin_api_tests.py]() for test code. Results below: 
+See [admin_module/admin_api_tests.py](https://github.com/sadiela/hospital-app/blob/main/admin_module/admin_api_tests.py) for test code. Results below: 
 
 <img width="427" alt="Screen Shot 2022-04-10 at 6 42 02 PM" src="https://user-images.githubusercontent.com/18174572/162643038-f2469bef-2402-4d06-99ac-250a30650f1e.png">
