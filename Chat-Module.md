@@ -40,15 +40,15 @@ voice_message: Raw (OPTIONAL)
 video_message: Raw (OPTIONAL)
 ```
 
-##### **GET** ROOT_URL/chat/message/<chatid>
+##### **GET** ROOT_URL/chat/message/\<chatid\>
 
 Return message with given chatid from chat database.
 
-##### **GET** ROOT_URL/chat/session/<session>
+##### **GET** ROOT_URL/chat/session/\<sessionid\>
 
 Return all messages with the given sessionid from chat database. 
 
-##### **GET** ROOT_URL/chat/user/<userid>
+##### **GET** ROOT_URL/chat/user/\<userid\>
 
 Return all messages sent by the given userid from chat database. 
 
@@ -56,7 +56,7 @@ Return all messages sent by the given userid from chat database.
 
 Return all messages from chat database. 
 
-##### **GET** ROOT_URL/chat/delete/<chatid>
+##### **GET** ROOT_URL/chat/delete/\<chatid\>
 
 Delete the message with the given chatid from the chat database
 
