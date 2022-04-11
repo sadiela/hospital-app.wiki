@@ -29,7 +29,7 @@ Possible values for `DATA_TYPE`:
 * oximeter
 * glucometer
 
-#### Functions
+### Functions
 ##### POST ROOT_URL/device/add-data
 
 Add new data to the database. Data must be in json format and follow the specifications detailed above. 
