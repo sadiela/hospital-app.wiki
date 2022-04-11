@@ -38,15 +38,15 @@ video_message: Raw (OPTIONAL)
 
 Return list of all valid device IDs.
 
-##### **GET** ROOT_URL/admin/doctors/<patientid>
+##### **GET** ROOT_URL/admin/doctors/\<patientid\>
 
 Return IDs of all doctors assigned to the given patient.  
 
-##### **GET** ROOT_URL/admin/patients/<doctorid>
+##### **GET** ROOT_URL/admin/patients/\<doctorid\>
 
 Return IDs of all patients assigned to the given doctor.  
 
-##### **GET** ROOT_URL/admin/people/<roleid>
+##### **GET** ROOT_URL/admin/people/\<roleid\>
 
 Return data for all users of the provided role.
 
