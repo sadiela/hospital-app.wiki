@@ -14,12 +14,11 @@ Third party devices will push data to the system via HTTP POST requests. The dat
 }
 ```
 
-* `DEVICE_KEY`: The device must have a key and that key must match the list of authorized keys in the device database
+* `DEVICE_KEY`: The device must have a key and that key must match the list of authorized keys in the **device database**
 * `USER_NAME`: Provide unique identifier for device user which must match the user assigned to the device in the device database
 * `DATA_TYPE`: The type of data the following values correspond to
 * `VALUE`: Measurement value at the given time
 * `DATETIME_STRING`: Date/time when measurement was taken must be in the following format: "2020-03-27T19:46:21" --> `%Y-%m-%dT%H:%M:%S`. Assumed to be EST.
-
 
 Possible values for `DATA_TYPE`:
 * temperature
@@ -30,6 +29,13 @@ Possible values for `DATA_TYPE`:
 * glucometer
 
 ### Functions
+##### POST ROOT_URL/device/add-device
+
+Add a new device to the device database. Device must be passed in JSON format and have the following fields: 
+```css
+deviceid: String
+```
+
 ##### POST ROOT_URL/device/add-data
 
 Add new data to the database. Data must be in json format and follow the specifications detailed above. 
@@ -38,10 +44,13 @@ Add new data to the database. Data must be in json format and follow the specifi
 
 Get patient's data for a specific datatype. 
 
-#### Error Conditions
-* patient data is not sent as a JSON object
-* patient data has no key field
-* key is not in valid device keys list
+##### POST ROOT_URL/device/delete-data/\<deviceid\>
+
+Delete all data from health database provided by the given device. 
+
+##### POST ROOT_URL/device/delete-device/\<deviceid\>
+
+Delete the device from the device database. 
 
 ### Test Results
 **Test Cases**
@@ -79,10 +88,11 @@ Get patient's data for a specific datatype.
     1. Valid request `http://127.0.0.1:5000/device/patients/JohnDoe/weight`
     2. Invalid user `http://127.0.0.1:5000/device/patients/JanetDoe/pulse`
     3. Invalid data type `http://127.0.0.1:5000/device/patients/JaneDoe/blood_press`
+3. Delete data provided by a certain device `http://127.0.0.1:5000/device/delete-data/def`
+4. Delete a device `http://127.0.0.1:5000/device/delete-device/def`
 
 See [device_module/device_api_tests.py](https://github.com/sadiela/hospital-app/blob/main/device_module/device_api_tests.py) for full test code. See results of tests below:
 
-<img width="516" alt="Screen Shot 2022-04-10 at 7 58 31 PM" src="https://user-images.githubusercontent.com/18174572/162645507-79e4eb57-d578-4dca-b7b5-11b1c41d5fd2.png">
 
-
+![device_api_tests](https://user-images.githubusercontent.com/18174572/162814401-0a9a1ea8-6ec0-444d-8b37-37d53407ca37.PNG)
 
