@@ -12,12 +12,14 @@
    * Role
    * PCP (if patient) 
 ### Health Measurements Database(s)
-* One of these for each data type (bp, weight, height, temp, etc.)
 * Rows represent readings
 * Each row has the following columns:
+   * Data ID
+   * Source device
    * **User** ID
-   * Temperature
-   * Time
+   * Data type
+   * Timestamp
+   * Value
 ### Device Database
 * Device Name
 * MAC Address(?)
