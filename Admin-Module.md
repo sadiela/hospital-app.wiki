@@ -36,6 +36,10 @@ video_message: Raw (OPTIONAL)
 
 ##### **GET** ROOT_URL/admin/devices
 
+##### **POST** ROOT_URL/admin/assign_device/<deviceid>/<patientid>
+
+Assign specified device to specified user. 
+
 Return list of all valid device IDs.
 
 ##### **GET** ROOT_URL/admin/doctors/\<patientid\>
@@ -106,13 +110,15 @@ Remove specified user from the user database (ADMINS ONLY)
         }
         ```
 2. List devices `'http://127.0.0.1:5000/admin/devices'`
-3. List all patients `'http://127.0.0.1:5000/admin/people/0'`
-4. List all doctors `'http://127.0.0.1:5000/admin/people/1'`
-5. List all administrators `'http://127.0.0.1:5000/admin/people/2'`
-6. List all doctors for a given patient `'http://127.0.0.1:5000/admin/doctors/0'`
-7. List all patients for a given doctor `'http://127.0.0.1:5000/admin/patients/2'`
-8. Delete user `'http://127.0.0.1:5000/admin/remove_user/0'`
+3. Assign a device to a patient `'http://127.0.0.1:5000/admin/assign_device/def/0'`
+4. List all patients `'http://127.0.0.1:5000/admin/people/0'`
+5. List all doctors `'http://127.0.0.1:5000/admin/people/1'`
+6. List all administrators `'http://127.0.0.1:5000/admin/people/2'`
+7. List all doctors for a given patient `'http://127.0.0.1:5000/admin/doctors/0'`
+8. List all patients for a given doctor `'http://127.0.0.1:5000/admin/patients/2'`
+9. Delete user `'http://127.0.0.1:5000/admin/remove_user/0'`
 
 See [admin_module/admin_api_tests.py](https://github.com/sadiela/hospital-app/blob/main/admin_module/admin_api_tests.py) for test code. Results below: 
 
-<img width="427" alt="Screen Shot 2022-04-10 at 6 42 02 PM" src="https://user-images.githubusercontent.com/18174572/162643038-f2469bef-2402-4d06-99ac-250a30650f1e.png">
+![admin_api_tests](https://user-images.githubusercontent.com/18174572/162815195-aad4d64e-9cd4-463c-b54b-4533e45f093a.PNG)
+
