@@ -30,11 +30,11 @@ Possible values for `DATA_TYPE`:
 * glucometer
 
 #### Functions
-POST `ROOT_URL/device/add-data`
+##### POST ROOT_URL/device/add-data
 
 Add new data to the database. Data must be in json format and follow the specifications detailed above. 
 
-GET `ROOT_URL/device/patients/\<patientid\>/\<datatype\>`
+##### GET ROOT_URL/device/patients/\<patientid\>/\<datatype\>
 
 Get patient's data for a specific datatype. 
 
