@@ -63,7 +63,7 @@ doctors: List(Int)
 patients: List(Int)
 ```
 
-##### **POST** ROOT_URL/admin/remove_user/<userid>
+##### **POST** ROOT_URL/admin/remove_user/\<userid\>
 
 Remove specified user from the user database (ADMINS ONLY)
 
