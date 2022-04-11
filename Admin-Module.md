@@ -12,9 +12,9 @@ Entries in the device database will have the following fields:
 * Device ID (required)
 
 There are three potential user roles and we assume each user can only have one role. The roles and their IDs are: 
-* patient : 1
-* doctor : 2
-* administrator : 3
+* **patient**: 0
+* **doctor**: 1
+* **administrator**: 2
 
 Each user will have different permissions for API use, etc. 
 
